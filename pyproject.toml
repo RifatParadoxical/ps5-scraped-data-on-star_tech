@@ -1,7 +1,7 @@
 [project]
 name = "ps5-scraped-data-on-star-tech"
 version = "0.1.0"
-description = "Add your description here"
+description = "Scraped data from from star tech for ps5 console."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
